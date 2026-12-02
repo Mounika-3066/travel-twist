@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Travel Twist — thoughtfully planned escapes, stays and experiences." />
+  <title>Travel Twist | Find your next escape</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#"><span class="brand-mark">✦</span> travel<span>twist</span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#destinations">Destinations</a>
+      <a href="#experiences">Experiences</a>
+      <a href="#how-it-works">How it works</a>
+    </nav>
+    <a class="header-cta" href="#planner">Plan a trip <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow light">YOUR NEXT CHAPTER STARTS HERE</p>
+        <h1>Find your<br><em>somewhere.</em></h1>
+        <p class="hero-copy">A little change of scenery can change everything. Discover places worth the journey.</p>
+        <a class="button button-light" href="#destinations">Explore destinations <span>→</span></a>
+      </div>
+      <div class="hero-note"><span class="note-line"></span><span>Curated escapes · Made for you</span></div>
+      <div class="hero-count"><strong>01</strong><span> / 04</span></div>
+    </section>
+
+    <section class="search-wrap" id="planner">
+      <form class="search-panel" id="searchForm">
+        <label class="search-field">
+          <span>WHERE TO?</span>
+          <select id="destinationInput" required>
+            <option value="">Choose a destination</option>
+            <option>Udaipur</option><option>Goa</option><option>Manali</option><option>Jaipur</option><option>Munnar</option>
+          </select>
+        </label>
+        <label class="search-field">
+          <span>CHECK IN</span>
+          <input id="dateInput" type="date" required />
+        </label>
+        <label class="search-field">
+          <span>TRAVELLERS</span>
+          <select id="travellerInput"><option>2 travellers</option><option>1 traveller</option><option>3 travellers</option><option>4 travellers</option><option>5+ travellers</option></select>
+        </label>
+        <button class="button button-dark search-button" type="submit">Find my escape <span>→</span></button>
+      </form>
+      <p class="search-feedback" id="searchFeedback" aria-live="polite"></p>
+    </section>
+
+    <section class="section destinations-section" id="destinations">
+      <div class="section-heading">
+        <div><p class="eyebrow">A WORLD OF POSSIBILITIES</p><h2>Places that stay<br><em>with you.</em></h2></div>
+        <p class="section-intro">From slow mornings by the sea to mountain air that clears your mind, find a place that feels like yours.</p>
+      </div>
+      <div class="filter-row" role="group" aria-label="Filter destinations">
+        <button class="filter-chip active" data-filter="All">All places</button>
+        <button class="filter-chip" data-filter="Beach">Beach</button>
+        <button class="filter-chip" data-filter="Mountains">Mountains</button>
+        <button class="filter-chip" data-filter="Culture">Culture</button>
+      </div>
+      <div class="destination-grid" id="destinationGrid">
+        <article class="destination-card" data-category="Culture">
+          <div class="destination-image udaipur"><span class="card-tag">CULTURE</span><button class="save-btn" aria-label="Save Udaipur">♡</button></div>
+          <div class="card-info"><div><h3>Udaipur, Rajasthan</h3><p>Palaces, lakes & slow days</p></div><span class="rating">★ 4.9</span></div>
+          <div class="card-bottom"><span>From <strong>₹6,500</strong> / person</span><a href="#planner" class="text-link" data-place="Udaipur">Explore ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="Beach">
+          <div class="destination-image goa"><span class="card-tag">BEACH</span><button class="save-btn" aria-label="Save Goa">♡</button></div>
+          <div class="card-info"><div><h3>South Goa</h3><p>Golden shores & open skies</p></div><span class="rating">★ 4.8</span></div>
+          <div class="card-bottom"><span>From <strong>₹5,200</strong> / person</span><a href="#planner" class="text-link" data-place="Goa">Explore ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="Mountains">
+          <div class="destination-image manali"><span class="card-tag">MOUNTAINS</span><button class="save-btn" aria-label="Save Manali">♡</button></div>
+          <div class="card-info"><div><h3>Manali, Himachal</h3><p>Pine trails & mountain air</p></div><span class="rating">★ 4.9</span></div>
+          <div class="card-bottom"><span>From <strong>₹8,900</strong> / person</span><a href="#planner" class="text-link" data-place="Manali">Explore ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="Culture">
+          <div class="destination-image jaipur"><span class="card-tag">CULTURE</span><button class="save-btn" aria-label="Save Jaipur">♡</button></div>
+          <div class="card-info"><div><h3>Jaipur, Rajasthan</h3><p>Colour, craft & heritage</p></div><span class="rating">★ 4.7</span></div>
+          <div class="card-bottom"><span>From <strong>₹4,800</strong> / person</span><a href="#planner" class="text-link" data-place="Jaipur">Explore ↗</a></div>
+        </article>
+        <article class="destination-card" data-category="Mountains">
+          <div class="destination-image munnar"><span class="card-tag">NATURE</span><button class="save-btn" aria-label="Save Munnar">♡</button></div>
+          <div class="card-info"><div><h3>Munnar, Kerala</h3><p>Tea gardens & misty hills</p></div><span class="rating">★ 4.8</span></div>
+          <div class="card-bottom"><span>From <strong>₹7,100</strong> / person</span><a href="#planner" class="text-link" data-place="Munnar">Explore ↗</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="experience-section" id="experiences">
+      <div class="experience-image"></div>
+      <div class="experience-content">
+        <p class="eyebrow light">TRAVEL A LITTLE DIFFERENTLY</p>
+        <h2>Not just places.<br><em>Feelings.</em></h2>
+        <p>Take the scenic route. Find the tiny café. Watch the sun set without checking the time. The best parts of a trip are often the ones you didn't plan.</p>
+        <a class="button button-outline" href="#planner">Start exploring <span>→</span></a>
+      </div>
+    </section>
+
+    <section class="section how-section" id="how-it-works">
+      <div class="section-heading compact"><div><p class="eyebrow">LESS PLANNING, MORE LIVING</p><h2>Your trip, in <em>three steps.</em></h2></div></div>
+      <div class="steps-grid">
+        <div class="step"><span class="step-number">01</span><h3>Pick your place</h3><p>Choose a destination that matches your mood, pace and kind of adventure.</p></div>
+        <div class="step"><span class="step-number">02</span><h3>Make it yours</h3><p>Choose your dates and group size. Shape a getaway that feels personal.</p></div>
+        <div class="step"><span class="step-number">03</span><h3>Go make memories</h3><p>You're all set to turn a saved idea into a story worth telling.</p></div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div><p class="eyebrow light">A NOTE FROM SOMEWHERE</p><h2>Good trips start<br>with a little <em>inspiration.</em></h2></div>
+      <form id="newsletterForm" class="newsletter-form"><label for="emailInput">Get occasional travel inspiration</label><div><input id="emailInput" type="email" placeholder="Your email address" required><button type="submit" aria-label="Subscribe">→</button></div><p id="newsletterFeedback" aria-live="polite"></p></form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand brand-footer" href="#"><span class="brand-mark">✦</span> travel<span>twist</span></a>
+    <p>Find your somewhere. Make it unforgettable.</p>
+    <span>© 2026 Travel Twist · Marella Mounika</span>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
